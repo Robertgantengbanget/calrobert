@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator SPL N×N — Gauss-Jordan & Schur Complement</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>KALKULATOR SPL N×N</h1>
+
+    <div class="controls-top">
+      <label>Ukuran matriks: 
+        <select id="ukuran">
+          <option value="2">2 × 2</option>
+          <option value="3" selected>3 × 3</option>
+          <option value="4">4 × 4</option>
+          <option value="5">5 × 5</option>
+          <option value="6">6 × 6</option>
+          <option value="7">7 × 7</option>
+          <option value="8">8 × 8</option>
+          <option value="9">9 × 9</option>
+          <option value="10">10 × 10</option>
+        </select>
+      </label>
+      <button onclick="buatMatriks()">BUAT MATRIKS</button>
+    </div>
+
+    <div id="input-container"></div>
+
+    <div class="controls">
+      <select id="metode">
+        <option value="gaussjordan">Metode Gauss-Jordan (semua ukuran)</option>
+        <option value="schur">Metode Schur Complement (hanya sampai 3×3)</option>
+      </select>
+      <button onclick="jalankan()">HITUNG SEKARANG</button>
+    </div>
+
+    <div id="hasil" class="result fade-in"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
